@@ -40,4 +40,4 @@ The experiments were executed using git, we create one branch of the code for ea
  ## Running Experiments
 In order to execute the codes you must run script:  CoalitionFormationForMAS/DissertationProject/experiment/expiriment.sh
 
-Into this script you configure what are the **branches**, **experiments** and **number of simulations** you want to perform.
+Into this script you configure what are the **destination folder**, **branches**, **experiments**, and **number of simulations** you want to perform.
